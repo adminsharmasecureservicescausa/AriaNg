@@ -1,6 +1,6 @@
 # AriaNg
 [![License](https://img.shields.io/github/license/mayswind/AriaNg.svg?style=flat)](https://github.com/mayswind/AriaNg/blob/master/LICENSE)
-[![Lastest Build](https://img.shields.io/circleci/project/github/mayswind/AriaNg.svg?style=flat)](https://circleci.com/gh/mayswind/AriaNg/tree/master)
+[![Lastest Build](https://img.shields.io/github/actions/workflow/status/mayswind/AriaNg/build-snapshot.yml?branch=master)](https://github.com/mayswind/AriaNg/actions)
 [![Lastest Release](https://img.shields.io/github/release/mayswind/AriaNg.svg?style=flat)](https://github.com/mayswind/AriaNg/releases)
 
 ## Introduction
@@ -58,6 +58,30 @@ The builds will be placed in the dist directory.
 
 #### Usage Notes
 Since AriaNg standard version loads language resources asynchronously, you may not open index.html directly on the local file system to run AriaNg. It is recommended that you can use the all-in-one version or deploy AriaNg in a web container or download [AriaNg Native](https://github.com/mayswind/AriaNg-Native) that does not require a browser to run.
+
+## Translating
+
+Everyone is welcome to contribute translations. All translations files are put in `/src/langs/`. You can just modify and commit a new pull request.
+
+If you want to translate AriaNg to a new language, you can add language configuration to `/src/scripts/config/languages.js`, then copy `/i18n/en.sample.txt` to `/src/langs/` and rename it to the language code to be translated, then you can start the translation work.
+
+Currently available translations:
+
+| Tag | Language | Contributors |
+| --- | --- | --- |
+| cz-CZ | Čeština | [@vorm04](https://github.com/vorm04) |
+| de-DE | Deutsch | [@Malonsow](https://github.com/Malonsow) |
+| en | English | / |
+| es | Español | [@castillofrancodamian](https://github.com/castillofrancodamian) |
+| fr-FR | Français | [@Valaraukar86](https://github.com/Valaraukar86) |
+| it-IT | Italiano | [@ale-saglia](https://github.com/ale-saglia) |
+| ja-JP | 日本語 | [@massangoDa](https://github.com/massangoDa) |
+| pl-PL | Polski | [@Pirania3680](https://github.com/Pirania3680) |
+| ru-RU | Русский | [@gazizovemil](https://github.com/gazizovemil) |
+| zh-Hans | 简体中文 | / |
+| zh-Hant | 繁體中文 | [@zhtw2013](https://github.com/zhtw2013) [@ChiaYen-Kan](https://github.com/ChiaYen-Kan) |
+
+Don't see your language? Help us add it!
 
 ## Documents
 1. [English](http://ariang.mayswind.net)
